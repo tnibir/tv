@@ -30,28 +30,8 @@ GROUPS = ["Bangladeshi", "Kolkata Bangla", "Indian", "Indian News", "News", "Car
           "Documentary", "English Movies", "Sports", "Music", "Islamic"]
 
 # ---- what is allowed in -------------------------------------------------------
-# Broadcasters' own CDNs and free ad-supported platforms. English channels must be on one.
-OFFICIAL = re.compile(r"""(^|\.)(amagi\.tv|wurl\.com|wurl\.tv|samsungtv\.plus|pluto\.tv|akamaized\.net|
- akamaihd\.net|cloudfront\.net|amazonaws\.com|getaj\.net|brightcove\.com|jwp\.services|ottera\.tv|
- getpublica\.com|sinclairstoryline\.com|roku\.com|tubi\.io|tubi\.video|xumo\.com|rakuten\.tv|sofast\.tv|
- france24\.com|trt\.com\.tr|medya\.trt\.com\.tr|cgtn\.com|nhkworld\.jp|nhk\.or\.jp|bloomberg\.com|
- rt\.com|rttv\.com|redbull\.com|redbull\.tv|nasa\.gov|uplynk\.com|cbsnews\.com|cbsnstream\.cbsnews\.com|
- cbsaavideo\.com|go\.com|foxweather\.com|euronews\.com|arirang\.com|presstv\.ir|presstv\.com|mediacorp\.sg|
- skynews\.com|wns\.live|pbskids\.org|frequency\.stream|transmit\.live|thewosgroup\.com|jmp2\.uk|
- thehlive\.com|skycdp\.com|distro\.tv|jsrdn\.com|edgenextcdn\.net|runn\.tv)$""", re.X)
-# Subscription channels: accepted only from a free platform that carries them officially.
-FAST = re.compile(r"(^|\.)(amagi\.tv|wurl\.com|samsungtv\.plus|pluto\.tv|rakuten\.tv|runn\.tv|jmp2\.uk)$")
-PAY = re.compile(r"""^(star\s|sony\s|colors|zee\s(?!news|24|bihar|business|punjab|rajasthan|madhya|delhi|uttar|salaam)|
- &|jalsha|nick|disney|cartoon\snetwork|cartoonito|boomerang|pogo|hungama|hbo|cinemax|axn|syfy|showtime|starz|
- amc\b|tcm|warner|paramount\snet|usa\snetwork|universal|movies\snow|mnx|mn\+|romedy|history|nat(ional)?\s?geo|
- discovery|animal\splanet|investigation|tlc|bbc\s(earth|four|one|two|three)|cbeebies|cbbc|espn|sky\ssports|
- tnt|bein|willow|ten\s|eurosport|super\ssport|fox\s(movies|sports\s\d)|mtv\b|vh1|comedy\scentral|babytv|
- tooncast|cine(canal|\ssony)|dreamworks|jimjam|teennick|american\sheroes|military\shistory|ifc|adult\sswim)""",
-                 re.X | re.I)
 BAD_HOST = re.compile(r"(workers\.dev|onrender\.com|neocities\.org|duckdns\.org|dpdns\.org|"
                       r"raw\.githubusercontent\.com|youtube\.com|youtu\.be|twitch\.tv|dailymotion\.com)$")
-# Links carrying somebody's login or session.
-PERSONAL = re.compile(r"[?&](token|username|password)=|/live/[^/]+/[^/]+/\d+(\.ts|\.m3u8)?$|/get\.php", re.I)
 SKIP = re.compile(r"^(south park|abc news live \d|cbs news (?!24)|sky news extra|arirang un|peace tv|pbs kids (?!hawaii)|"
                   r"mcn6|nickelodeon en esp|tortues|cnbc awaaz|m3u world)| radio\b|en francais", re.I)
 WORLD_NEWS = re.compile(r"""^(al\sjazeera\senglish|al\sjazeera$|bbc\snews|cnn\b|dw$|france\s24$|trt\sworld|cna\b|
@@ -148,15 +128,9 @@ def classify(name, country, cats, langs):
 
 def allowed(name, group, url):
     h = host(url)
-    if not url.startswith(("http://", "https://")) or BAD_HOST.search(h) or PERSONAL.search(url) or ".mpd" in url:
+    if not url.startswith(("http://", "https://")) or BAD_HOST.search(h) or ".mpd" in url:
         return False
-    if PAY.match(name) and not FAST.search(h):
-        return False
-    if group == "Bangladeshi":
-        return True
-    if group in ("Kolkata Bangla", "Indian", "Indian News", "Islamic"):
-        return not is_ip(h)
-    return bool(OFFICIAL.search(h)) or (group in ("Cartoon", "Sports") and h.endswith((".ektv.in", ".pishow.tv")))
+    return True
 
 
 def load(zips=None):
@@ -281,7 +255,7 @@ def test(c):
 
 def rank(c):
     return (c.geo, c.partial, c.source == "bdiptv", is_ip(host(c.url)), bool(c.ua or c.ref),
-            host(c.url) == "jmp2.uk", not OFFICIAL.search(host(c.url)), -c.res)
+            host(c.url) == "jmp2.uk", -c.res)
 
 
 def write(picks):

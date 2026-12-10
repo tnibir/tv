@@ -1,0 +1,22 @@
+name: Update tv.m3u
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 21 * * *"   # 03:17 in Dhaka
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py --remote
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tv.m3u report.csv
+          git diff --cached --quiet || git commit -m "Update tv.m3u"
+          git pull --rebase
+          git push

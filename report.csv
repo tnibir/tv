@@ -39,7 +39,6 @@ Bangladeshi,BTV World,skipped,failed at home,bdiptv,http://103.205.133.19/hls/bt
 Bangladeshi,Bangla TV,ok,,bdix-iptv,https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
 Bangladeshi,Bangla TV,skipped,failed at home,bdix-iptv,https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
 Bangladeshi,Bangla TV,skipped,failed at home,bdix-iptv,https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/tracks-v1a1/mono.ts.m3u8
-Bangladeshi,Bangla TV,ok,,rokon-iptv,https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 Bangladeshi,Bangla TV,skipped,failed at home,bdiptv,http://103.205.133.14/hls/banglatv.m3u8
 Bangladeshi,Bangla TV,skipped,failed at home,bdiptv,http://103.205.133.19/hls/banglatv.m3u8
 Bangladeshi,Bangla Vision,skipped,failed at home,iptv-org,https://tvsen5.aynaott.com/banglavision/index.m3u8
@@ -52,7 +51,7 @@ Bangladeshi,Bangla Vision,skipped,failed at home,bdiptv,http://iptv.kitv.live:19
 Bangladeshi,Bijoy TV,ok,,bdix-iptv,https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
 Bangladeshi,Bijoy TV,skipped,failed at home,bdix-iptv,https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
 Bangladeshi,Bijoy TV,dead,HTTP 404,bdix-iptv,https://tvsen6.aynaott.com/N8Xfbsdhsdhsdhb/index.m3u8
-Bangladeshi,Boishakhi TV,ok,,iptv-org,https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+Bangladeshi,Boishakhi TV,dead,HTTP 404,iptv-org,https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 Bangladeshi,Boishakhi TV,skipped,failed at home,bdix-iptv,https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
 Bangladeshi,Boishakhi TV,skipped,failed at home,bdix-iptv,https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/tracks-v1a1/mono.ts.m3u8
 Bangladeshi,Boishakhi TV,skipped,failed at home,bdiptv,https://itpolly.iptv.digijadoo.net/live/boishakhi_tv/chunks.m3u8
@@ -97,7 +96,7 @@ Bangladeshi,DBC News,skipped,failed at home,bdiptv,http://103.49.168.172:8081/eb
 Bangladeshi,Deen TV,ok,,iptv-org,https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 Bangladeshi,Deepto TV,ok,,bdix-iptv,https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 Bangladeshi,Deepto TV,ok,,bdix-iptv,https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
-Bangladeshi,Deepto TV,ok,,bdix-iptv,https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
+Bangladeshi,Deepto TV,dead,HTTP 404,bdix-iptv,https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 Bangladeshi,Deepto TV,skipped,failed at home,naz-iptv,https://byphdgllyk.gpcdn.net/hls/deeptotv/0_1/index.m3u8
 Bangladeshi,Deepto TV,skipped,failed at home,bdiptv,https://itpolly.iptv.digijadoo.net/live/deepto_tv/chunks.m3u8
 Bangladeshi,Deepto TV,skipped,failed at home,bdiptv,https://edge01.iptv.digijadoo.net/live/deepto_tv/chunks.m3u8
@@ -197,8 +196,8 @@ Bangladeshi,Maasranga TV,skipped,failed at home,bdiptv,https://edge01.iptv.digij
 Bangladeshi,Maasranga TV,skipped,failed at home,bdiptv,http://iptv.kitv.live:1935/live/Shari/MTV-P/104.m3u8
 Bangladeshi,Maasranga TV,skipped,failed at home,bdiptv,http://pioneer.anytv.live:8080/masranga/tracks-v1a1/mono.m3u8
 Bangladeshi,Maasranga TV,skipped,failed at home,bdiptv,http://pioneer.anytv.live:8080/masranga/index.m3u8
-Bangladeshi,Matribhumi TV,dead,HTTP 404,iptv-org,http://live.playmax.live/matribhumi/index.m3u8
-Bangladeshi,Matribhumi TV,dead,HTTP 404,bdix-iptv,https://live.playmax.live/matribhumi/index.m3u8
+Bangladeshi,Matribhumi TV,ok,,iptv-org,http://live.playmax.live/matribhumi/index.m3u8
+Bangladeshi,Matribhumi TV,ok,,bdix-iptv,https://live.playmax.live/matribhumi/index.m3u8
 Bangladeshi,Matribhumi TV,ok,,bdix-iptv,https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8
 Bangladeshi,Mohona TV,ok,,bdix-iptv,https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
 Bangladeshi,Mohona TV,dead,HTTP 404,bdix-iptv,https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
@@ -240,7 +239,7 @@ Bangladeshi,Nagorik TV,skipped,failed at home,bdiptv,http://103.205.133.19/hls/n
 Bangladeshi,Nagorik TV,skipped,failed at home,bdiptv,http://iptv.kitv.live:1935/live/Shari/MTV-P/107.m3u8
 Bangladeshi,Nagorik TV,skipped,failed at home,bdiptv,http://103.135.208.14/live/ibox/bd/100.m3u8
 Bangladeshi,News 21 Bangla TV,skipped,failed at home,iptv-org,http://103.190.133.68:1935/news21live/live/playlist.m3u8
-Bangladeshi,News 21 Bangla TV,unsure,timed out,rokon-iptv,http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8
+Bangladeshi,News 21 Bangla TV,ok,,rokon-iptv,http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8
 Bangladeshi,News 24,ok,,bdix-iptv,https://amg13643-amg13643c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c1-amgplt0016/playlist.m3u8
 Bangladeshi,News 24,skipped,failed at home,bdix-iptv,https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
 Bangladeshi,News 24,dead,HTTP 404,bdix-iptv,https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8
@@ -299,14 +298,14 @@ Kolkata Bangla,Aakaash Aath,skipped,failed at home,iptv-org,https://mumt03.tango
 Kolkata Bangla,Aakaash Aath,ok,,iptv-org,https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/index.m3u8
 Kolkata Bangla,Akhon Kolkata,skipped,failed at home,iptv-org,https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
 Kolkata Bangla,Ananda Barta,ok,,iptv-org,https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
-Kolkata Bangla,BHI Channel,dead,HTTP 404,iptv-org,https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
+Kolkata Bangla,BHI Channel,ok,,iptv-org,https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
 Kolkata Bangla,Bangla Jago,ok,,iptv-org,https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
 Kolkata Bangla,CTVN AKD Plus,ok,,iptv-org,https://live.legitpro.co.in/ctvnakdplus/index.m3u8
 Kolkata Bangla,CTVN AKD Plus,ok,,iptv-org,https://cdn.pishow.tv/ott/live/448/master.m3u8
 Kolkata Bangla,CTVN AKD Plus,skipped,failed at home,iptv-org,https://mumt03.tangotv.in/Dsly5z3HCTVNAKDPLUS/index.m3u8
 Kolkata Bangla,Cine Jomjomat,skipped,failed at home,iptv-org,https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
 Kolkata Bangla,DD Bangla,ok,,iptv-org,https://cdn.pishow.tv/ott/live/37/master.m3u8
-Kolkata Bangla,DD Bangla,ok,,iptv-org,https://fta.ektv.in/live/197/master.m3u8
+Kolkata Bangla,DD Bangla,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/197/master.m3u8
 Kolkata Bangla,DD Bangla,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
 Kolkata Bangla,DD Tripura,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8
 Kolkata Bangla,Dhoom Music,ok,,iptv-org,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:dhoom.smil/playlist.m3u8
@@ -319,14 +318,14 @@ Kolkata Bangla,Enterr 10 Bangla,ok,,iptv-org,https://fta.ektv.in/live/658/master
 Kolkata Bangla,Enterr 10 Bangla,unsure,HTTP 403,iptv-org,https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8
 Kolkata Bangla,Enterr 10 Bangla,ok,,iptv-org,https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 Kolkata Bangla,Friends TV,skipped,failed at home,iptv-org,https://server.playontv.in/friendstv/index.m3u8
-Kolkata Bangla,Globe TV,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
+Kolkata Bangla,Globe TV,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
 Kolkata Bangla,Headlines Tripura,ok,,iptv-org,https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
 Kolkata Bangla,High News,ok,,iptv-org,https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
 Kolkata Bangla,KTV Bangla,ok,,iptv-org,https://stream.ottlive.co.in/ktvbangla/index.m3u8
 Kolkata Bangla,KTV Bangla,ok,,iptv-org,https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
 Kolkata Bangla,Khushboo Bangla,ok,,iptv-org,https://fta.ektv.in/live/375/master.m3u8
 Kolkata Bangla,Khushboo Bangla,ok,,iptv-org,https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
-Kolkata Bangla,Khushboo Bangla,dead,HTTP 404,iptv-org,https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8
+Kolkata Bangla,Khushboo Bangla,ok,,iptv-org,https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8
 Kolkata Bangla,Khushboo Bangla,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1473/master.m3u8
 Kolkata Bangla,Kolkata TV,ok,,iptv-org,https://cdn.ottlive.co.in/kolkatatv/index.m3u8
 Kolkata Bangla,Kolkata TV,ok,,iptv-org,https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d4017753-7155-4cee-8755-10f1b3eb6d77/index.m3u8
@@ -344,7 +343,7 @@ Kolkata Bangla,News18 Bangla,unsure,HTTP 451,free-tv,https://nw18live.cdn.jio.co
 Kolkata Bangla,Onkar News,ok,,iptv-org,https://stream.ottlive.co.in/onkarnews/index.m3u8
 Kolkata Bangla,Orange Bangla TV,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1499/master.m3u8
 Kolkata Bangla,R Plus,ok,,iptv-org,https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
-Kolkata Bangla,R Plus,ok,,iptv-org,https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
+Kolkata Bangla,R Plus,dead,HTTP 404,iptv-org,https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 Kolkata Bangla,R Plus,ok,,iptv-org,https://fta.ektv.in/live/662/master.m3u8
 Kolkata Bangla,R Plus,ok,,iptv-org,https://mumt05.tangotv.in/87NeALx2RPLUS/index.m3u8
 Kolkata Bangla,R Plus Gold,ok,,iptv-org,https://stream.ottlive.co.in/rplusgold/index.m3u8
@@ -376,7 +375,7 @@ Kolkata Bangla,Sristi TV,ok,,iptv-org,https://stream.ottlive.co.in/sristitv/inde
 Kolkata Bangla,Star Jalsha,ok,,iptv-org,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 Kolkata Bangla,TV9 Bangla,ok,,iptv-org,https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8
 Kolkata Bangla,TV9 Bangla,ok,,iptv-org,https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
-Kolkata Bangla,TV9 Bangla,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/Tv9Bangla/index.m3u8
+Kolkata Bangla,TV9 Bangla,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/Tv9Bangla/index.m3u8
 Kolkata Bangla,TV9 Bangla,ok,,iptv-org,https://fta.ektv.in/live/201/master.m3u8
 Kolkata Bangla,TV9 Bangla,ok,,iptv-org,https://streams.tangotv.in/TV9BANGLA/ORIGIN/index.m3u8
 Kolkata Bangla,Tara TV,ok,,iptv-org,https://stream.ottlive.co.in/taratv/index.m3u8
@@ -399,7 +398,7 @@ Indian,9XM,ok,,iptv-org,https://fta.ektv.in/live/155/master.m3u8
 Indian,9XM,ok,,iptv-org,https://streams.tangotv.in/9XM/ORIGIN/index.m3u8
 Indian,All Time Movies,ok,,iptv-org,https://fta.ektv.in/live/54/54_0.m3u8
 Indian,All Time Movies,ok,,iptv-org,https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
-Indian,All Time Movies,dead,HTTP 404,iptv-org,https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
+Indian,All Time Movies,ok,,iptv-org,https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
 Indian,Alright! TV,ok,,iptv-org,https://d3c7vdfq3tyeyw.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/v1/channel/ruskmedia/germane.m3u8
 Indian,Andy Haryana,skipped,failed at home,iptv-org,https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8
 Indian,Anjan TV,ok,,iptv-org,https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8
@@ -420,14 +419,14 @@ Indian,B4U Movies,ok,,iptv-org,https://streams.tangotv.in/B4UMOVIES/ORIGIN/index
 Indian,B4U Music,skipped,failed at home,iptv-org,http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
 Indian,B4U Music,ok,,iptv-org,https://cdn.pishow.tv/ott/live/415/master.m3u8
 Indian,B4U Music,ok,,iptv-org,https://fta.ektv.in/live/157/master.m3u8
-Indian,B4U Music,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/B4uMusic/index.m3u8
+Indian,B4U Music,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/B4uMusic/index.m3u8
 Indian,B4U Music,ok,,iptv-org,https://mumt04.tangotv.in/m18aqlK4B4UMUSIC/index.m3u8
 Indian,B4U Music,ok,,iptv-org,https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
 Indian,B4U Music,skipped,failed at home,iptv-org,https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8
 Indian,Balle Balle,ok,,iptv-org,https://mcncdndigital.com/worldpunjabitv/index.m3u8
 Indian,Balle Balle,ok,,iptv-org,https://cdn.pishow.tv/ott/live/987/master.m3u8
 Indian,Balle Balle,ok,,iptv-org,https://fta.ektv.in/live/365/master.m3u8
-Indian,Balle Balle,ok,,iptv-org,https://mumt04.tangotv.in/m18aqlK4BALLEBALLE/index.m3u8
+Indian,Balle Balle,dead,HTTP 404,iptv-org,https://mumt04.tangotv.in/m18aqlK4BALLEBALLE/index.m3u8
 Indian,Balle Balle,ok,,iptv-org,https://streams.tangotv.in/BALLEBALLE/ORIGIN/index.m3u8
 Indian,Balle Balle,ok,,iptv-org,https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
 Indian,Balle Balle,ok,,iptv-org,https://mcncdndigital.com/BalleBalleTV/livestream/playlist.m3u8
@@ -443,13 +442,13 @@ Indian,Colors Rishtey Americas,ok,,iptv-org,https://manatv.akamaized.net/090823/
 Indian,DD Arun Prabha,ok,,iptv-org,https://cdn.pishow.tv/ott/live/32/master.m3u8
 Indian,DD Arun Prabha,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/203/master.m3u8
 Indian,DD Arun Prabha,ok,,iptv-org,https://d2lk5u59tns74c.cloudfront.net/out/v1/308556d9fd1246adb479ef012a39bbfe/index.m3u8
-Indian,DD Assam,ok,,iptv-org,https://fta.ektv.in/live/672/master.m3u8
+Indian,DD Assam,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/672/master.m3u8
 Indian,DD Assam,ok,,iptv-org,https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
 Indian,DD Bharati,ok,,iptv-org,https://fta.ektv.in/live/335/master.m3u8
 Indian,DD Bharati,ok,,iptv-org,https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8
 Indian,DD Bharati,ok,,iptv-org,https://cdn.pishow.tv/ott/live/10/master.m3u8
-Indian,DD Bihar,ok,,iptv-org,https://fta.ektv.in/live/172/master.m3u8
-Indian,DD Bihar,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/ddbihar/index.m3u8
+Indian,DD Bihar,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/172/master.m3u8
+Indian,DD Bihar,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/ddbihar/index.m3u8
 Indian,DD Bihar,ok,,iptv-org,https://d2lk5u59tns74c.cloudfront.net/out/v1/380b0765f87741a4812bc952ec6fbf21/index.m3u8
 Indian,DD Bihar,ok,,iptv-org,https://cdn.pishow.tv/ott/live/35/master.m3u8
 Indian,DD Chhattisgarh,ok,,iptv-org,https://fta.ektv.in/live/577/master.m3u8
@@ -457,47 +456,47 @@ Indian,DD Chhattisgarh,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1
 Indian,DD Chhattisgarh,ok,,iptv-org,https://cdn.pishow.tv/ott/live/15/master.m3u8
 Indian,DD Haryana,ok,,iptv-org,https://fta.ektv.in/live/580/master.m3u8
 Indian,DD Haryana,ok,,iptv-org,https://d2lk5u59tns74c.cloudfront.net/out/v1/950fc69666474351bde0a32b9600c804/index.m3u8
-Indian,DD Himachal Pradesh,ok,,iptv-org,https://fta.ektv.in/live/575/master.m3u8
+Indian,DD Himachal Pradesh,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/575/master.m3u8
 Indian,DD Himachal Pradesh,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8
 Indian,DD India,ok,,iptv-org,https://fta.ektv.in/live/119/119_0.m3u8
-Indian,DD India,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
+Indian,DD India,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
 Indian,DD India,ok,,iptv-org,https://d2gvyg6lvauoko.cloudfront.net/230226/ddindia/chunks.m3u8
 Indian,DD India,ok,,iptv-org,https://d2gvyg6lvauoko.cloudfront.net/230226/ddindia/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 Indian,DD India,ok,,iptv-org,https://mumt05.tangotv.in/87NeALx2DDINDIA/index.m3u8
 Indian,DD India,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8
-Indian,DD India,ok,,iptv-org,https://cdn.pishow.tv/ott/live/23/master.m3u8
-Indian,DD Jharkhand,dead,HTTP 404,iptv-org,https://cdn.pishow.tv/ott/live/1617/master.m3u8
+Indian,DD India,dead,HTTP 404,iptv-org,https://cdn.pishow.tv/ott/live/23/master.m3u8
+Indian,DD Jharkhand,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1617/master.m3u8
 Indian,DD Jharkhand,ok,,iptv-org,https://fta.ektv.in/live/573/master.m3u8
 Indian,DD Jharkhand,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8
-Indian,DD Kashir,dead,"recording, not live",iptv-org,https://cdn.pishow.tv/ott/live/16/master.m3u8
-Indian,DD Kashir,ok,,iptv-org,https://fta.ektv.in/live/248/master.m3u8
+Indian,DD Kashir,ok,,iptv-org,https://cdn.pishow.tv/ott/live/16/master.m3u8
+Indian,DD Kashir,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/248/master.m3u8
 Indian,DD Kashir,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
-Indian,DD Madhya Pradesh,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
-Indian,DD Madhya Pradesh,ok,,iptv-org,https://fta.ektv.in/live/578/master.m3u8
+Indian,DD Madhya Pradesh,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
+Indian,DD Madhya Pradesh,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/578/master.m3u8
 Indian,DD Madhya Pradesh,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b5256b391a7c4ae6977535b73fd6f591/index.m3u8
 Indian,DD Madhya Pradesh,ok,,iptv-org,https://cdn.pishow.tv/ott/live/31/master.m3u8
 Indian,DD Manipur,ok,,iptv-org,https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8
 Indian,DD Meghalaya,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f81bc8d13dd49b484da35988abb8729/index.m3u8
 Indian,DD Nagaland,ok,,iptv-org,https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
 Indian,DD National,ok,,iptv-org,https://fta.ektv.in/live/15/master.m3u8
-Indian,DD National,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8
+Indian,DD National,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8
 Indian,DD National,ok,,iptv-org,https://streams.tangotv.in/DDNATIONALHD/ORIGIN/index.m3u8
 Indian,DD National,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
 Indian,DD National,skipped,failed at home,iptv-org,https://cdn.pishow.tv/ott/live/11/master.m3u8
-Indian,DD Rajasthan,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/ddrajasthan/index.m3u8
+Indian,DD Rajasthan,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/ddrajasthan/index.m3u8
 Indian,DD Rajasthan,ok,,iptv-org,https://d2lk5u59tns74c.cloudfront.net/out/v1/5b6bbbf682b741ecbe279f75a4a9a3e6/index.m3u8
 Indian,DD Rajasthan,ok,,iptv-org,https://cdn.pishow.tv/ott/live/34/master.m3u8
-Indian,DD Urdu,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8
+Indian,DD Urdu,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8
 Indian,DD Urdu,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/index.m3u8
 Indian,DD Urdu,ok,,iptv-org,https://cdn.pishow.tv/ott/live/8/master.m3u8
-Indian,DD Uttar Pradesh,ok,,iptv-org,https://fta.ektv.in/live/263/master.m3u8
+Indian,DD Uttar Pradesh,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/263/master.m3u8
 Indian,DD Uttar Pradesh,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/70d4f6874fa64032a685e3123520f07d/index.m3u8
 Indian,DD Uttar Pradesh,skipped,failed at home,iptv-org,https://cdn.pishow.tv/ott/live/36/master.m3u8
 Indian,DD Uttarakhand,ok,,iptv-org,https://fta.ektv.in/live/576/master.m3u8
 Indian,DD Uttarakhand,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a70323c56ac647c2a8c8fc34e4c73912/index.m3u8
 Indian,DD Uttarakhand,ok,,iptv-org,https://cdn.pishow.tv/ott/live/17/master.m3u8
 Indian,Dangal 2,ok,,iptv-org,https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
-Indian,Dangal 2,ok,,iptv-org,http://107.167.16.138/Dangal2/index.m3u8?token=test
+Indian,Dangal 2,unsure,HTTP 403,iptv-org,http://107.167.16.138/Dangal2/index.m3u8?token=test
 Indian,Dangal 2,skipped,failed at home,iptv-org,http://163.61.226.31:9981/stream/channelid/568470441?profile=pass
 Indian,Dangal 2,ok,,iptv-org,https://fta.ektv.in/live/18/master.m3u8
 Indian,Dangal 2,skipped,failed at home,iptv-org,https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8
@@ -529,7 +528,7 @@ Indian,Gangaur TV,ok,,iptv-org,https://fta.ektv.in/live/22/master.m3u8
 Indian,Gangaur TV,ok,,iptv-org,https://mumt04.tangotv.in/m18aqlK4GANGAURTV/index.m3u8
 Indian,Goldmines,ok,,iptv-org,https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 Indian,Goldmines,ok,,iptv-org,https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
-Indian,Goldmines,ok,,iptv-org,https://tvsen6.aynaott.com/hKrngve2/index.m3u8
+Indian,Goldmines,dead,HTTP 404,iptv-org,https://tvsen6.aynaott.com/hKrngve2/index.m3u8
 Indian,Goldmines,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1459/master.m3u8
 Indian,Goldmines 2,skipped,failed at home,iptv-org,https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8
 Indian,Goldmines 2,ok,,iptv-org,https://samitaorigin.tangotv.in/GOLDMINES2/SAMITAORIGIN/index.m3u8
@@ -568,7 +567,7 @@ Indian,MH One Movies,ok,,iptv-org,https://samitaorigin.tangotv.in/MHONEMOVIE/SAM
 Indian,MTV,ok,,iptv-org,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 Indian,Maha Movie,ok,,iptv-org,https://fta.ektv.in/live/48/48_0.m3u8
 Indian,Maha Movie,ok,,iptv-org,https://cdn.pishow.tv/ott/live/10007/master.m3u8
-Indian,Mango,dead,frozen,iptv-org,https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
+Indian,Mango,ok,,iptv-org,https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
 Indian,Manoranjan Grand,skipped,failed at home,iptv-org,http://163.61.226.31:9981/stream/channelid/1752367052?profile=pass
 Indian,Manoranjan Grand,ok,,iptv-org,https://fta.ektv.in/live/19/master.m3u8
 Indian,Manoranjan Grand,ok,,iptv-org,https://mumt06.tangotv.in/qYyB8fXVMANORANJANGRAND/index.m3u8
@@ -580,7 +579,7 @@ Indian,Manoranjan TV,skipped,failed at home,iptv-org,https://mumt04.tangotv.in/m
 Indian,Manoranjan TV,ok,,iptv-org,https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
 Indian,Manoranjan TV,skipped,failed at home,iptv-org,https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8
 Indian,Manoranjan TV,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1013/master.m3u8
-Indian,Mastiii,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
+Indian,Mastiii,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
 Indian,Mastiii,skipped,failed at home,iptv-org,https://tvsen3.aynaott.com/er7jmpVF/index.m3u8
 Indian,Mh 1 Prime,ok,,iptv-org,https://mumt04.tangotv.in/m18aqlK4MHONE/index.m3u8
 Indian,Mh 1 Prime,ok,,iptv-org,https://streams.tangotv.in/MHONE/ORIGIN/index.m3u8
@@ -592,7 +591,7 @@ Indian,Music India,skipped,failed at home,iptv-org,https://tvsen3.aynaott.com/Yd
 Indian,Music India,ok,,iptv-org,https://cdn.pishow.tv/ott/live/226/master.m3u8
 Indian,NH BollyFlix,ok,,iptv-org,https://jmp2.uk/stvp-IN46000140Q
 Indian,NH BollyRaga,ok,,iptv-org,https://jmp2.uk/stvp-IN460001373
-Indian,Network 10,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/Network10/index.m3u8
+Indian,Network 10,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/Network10/index.m3u8
 Indian,Network 10,ok,,iptv-org,https://network10.livebox.co.in/network10outhls/live.m3u8
 Indian,Network 10,ok,,iptv-org,https://d1msejlow1t3l4.cloudfront.net/fta/network10/playlist.m3u8
 Indian,Network 10,ok,,iptv-org,https://fta.ektv.in/live/611/master.m3u8
@@ -607,7 +606,7 @@ Indian,Parvasi TV,dead,HTTP 404,iptv-org,https://yuppnimrestreammum.akamaized.ne
 Indian,Pocket Films,unsure,HTTP 403,iptv-org,https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8
 Indian,Q TV,ok,,iptv-org,https://fta.ektv.in/live/25/master.m3u8
 Indian,Q TV,ok,,iptv-org,https://samitaorigin.tangotv.in/THEQ/SAMITAORIGIN/index.m3u8
-Indian,Q TV,dead,HTTP 404,iptv-org,https://tvsen6.aynaott.com/3PjZZahm/index.m3u8
+Indian,Q TV,ok,,iptv-org,https://tvsen6.aynaott.com/3PjZZahm/index.m3u8
 Indian,Q TV,ok,,iptv-org,https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
 Indian,SRK TV,dead,HTTP 404,iptv-org,https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 Indian,SRK TV,ok,,iptv-org,https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8
@@ -635,10 +634,10 @@ Indian,Sony Entertainment Television,ok,,iptv-org,http://38.96.178.205/SONYHD/in
 Indian,Sony Max,ok,,iptv-org,https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 Indian,South Station,ok,,iptv-org,https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
 Indian,Star Vijay,ok,,iptv-org,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
-Indian,Steelbird Music,dead,HTTP 404,iptv-org,https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
+Indian,Steelbird Music,ok,,iptv-org,https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
 Indian,Swastik Stories,ok,,iptv-org,https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
 Indian,TV BRICS English,ok,,iptv-org,https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
-Indian,The Movie Club,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
+Indian,The Movie Club,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
 Indian,The Movie Club,ok,,iptv-org,https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 Indian,The Movie Club,ok,,iptv-org,https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
 Indian,Vii MEDIA,ok,,iptv-org,https://viimedia.akamaized.net/viimedia/master.m3u8
@@ -656,14 +655,14 @@ Indian,Zee South Flix,skipped,failed at home,iptv-org,https://amg00862-amg00862c
 Indian,Zingabad,ok,,iptv-org,https://stream.ottlive.co.in/zingabad/index.m3u8
 Indian,Zoom,ok,,iptv-org,https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 Indian,Zoom,ok,,iptv-org,https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
-Indian,Zoom,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
+Indian,Zoom,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 Indian News,ABP Ganga,ok,,iptv-org,https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
 Indian News,ABP Ganga,ok,,iptv-org,https://fta.ektv.in/live/594/master.m3u8
 Indian News,ABP Ganga,ok,,iptv-org,https://mumt05.tangotv.in/87NeALx2ABPGANGA/index.m3u8
 Indian News,ABP News,ok,,iptv-org,https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
 Indian News,ABP News,ok,,iptv-org,https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-472500/abpnews/master.m3u8
 Indian News,ABP News,ok,,iptv-org,https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
-Indian News,ABP News,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/ABPNews/index.m3u8
+Indian News,ABP News,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/ABPNews/index.m3u8
 Indian News,ABP News,skipped,failed at home,iptv-org,http://163.61.226.31:9981/stream/channelid/326226352?profile=pass
 Indian News,ABP News,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1057/master.m3u8
 Indian News,ABP News,ok,,iptv-org,https://fta.ektv.in/live/595/master.m3u8
@@ -701,7 +700,7 @@ Indian News,Bansal News,unsure,HTTP 401,iptv-org,https://8yzmq2gbdvax-hls-live.w
 Indian News,Bansal News,ok,,iptv-org,https://d1msejlow1t3l4.cloudfront.net/fta/bansalnews/playlist.m3u8
 Indian News,Bansal News,unsure,HTTP 403,iptv-org,https://mumt07.tangotv.in/zHjX9OFlBANSALNEWS/index.m3u8
 Indian News,Bansal News,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1051/master.m3u8
-Indian News,Bharat AtoZ,ok,,iptv-org,https://live.ekamraott.com/4tv/bharata2z/index.m3u8
+Indian News,Bharat AtoZ,dead,HTTP 404,iptv-org,https://live.ekamraott.com/4tv/bharata2z/index.m3u8
 Indian News,Bharat Express,ok,,iptv-org,https://stream.ottlive.co.in/bharatexpress/index.m3u8
 Indian News,Bharat Express,ok,,iptv-org,https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e029a22c-cbd9-493b-9b37-e7f0cabe78cc/index.m3u8
 Indian News,Bharat Express,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1139/master.m3u8
@@ -719,15 +718,15 @@ Indian News,Bharat24,ok,,iptv-org,https://fta.ektv.in/live/104/104_0.m3u8
 Indian News,Bharat24,ok,,iptv-org,https://mumt06.tangotv.in/qYyB8fXVBHARAT24/index.m3u8
 Indian News,Bharat24,ok,,iptv-org,https://streams.tangotv.in/BHARAT24/ORIGIN/index.m3u8
 Indian News,C-10,ok,,iptv-org,https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
-Indian News,CVR English,ok,,iptv-org,https://fta.ektv.in/live/701/master.m3u8
-Indian News,CVR English,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/CVREnglishNews/index.m3u8
+Indian News,CVR English,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/701/master.m3u8
+Indian News,CVR English,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/CVREnglishNews/index.m3u8
 Indian News,CVR English,skipped,failed at home,iptv-org,https://mumt03.tangotv.in/Dsly5z3HCVRNEWSENGLISH/index.m3u8
 Indian News,CVR English,ok,,iptv-org,https://yuppnimrestreammum.akamaized.net/181224/smil:cvrnewseng.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 Indian News,CVR English,ok,,iptv-org,https://cdn.pishow.tv/ott/live/425/master.m3u8
 Indian News,Cnews Bharat,ok,,iptv-org,https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
-Indian News,DD Mizoram,ok,,iptv-org,https://fta.ektv.in/live/381/master.m3u8
+Indian News,DD Mizoram,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/381/master.m3u8
 Indian News,DD Mizoram,ok,,iptv-org,https://d2lk5u59tns74c.cloudfront.net/out/v1/eea48c6b61074052a2fa8532ff795ff1/index.m3u8
-Indian News,DD News,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
+Indian News,DD News,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
 Indian News,DD News,skipped,failed at home,iptv-org,http://163.61.226.31:9981/stream/channelid/920088460?profile=pass
 Indian News,DD News,ok,,iptv-org,https://streams.tangotv.in/DDNEWS/ORIGIN/index.m3u8
 Indian News,DD News,ok,,iptv-org,https://fta.ektv.in/live/117/117_0.m3u8
@@ -756,7 +755,7 @@ Indian News,Hindi Khabar,ok,,iptv-org,https://mumt04.tangotv.in/m18aqlK4HINDIKHA
 Indian News,Hindi Khabar,ok,,iptv-org,https://d1msejlow1t3l4.cloudfront.net/fta/hindikhabar/playlist.m3u8
 Indian News,Hindi Khabar,skipped,failed at home,iptv-org,https://tvsen7.aynaott.com/HindiKhabar/index.m3u8
 Indian News,Hindi Khabar,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1041/master.m3u8
-Indian News,Hornbill TV,ok,,iptv-org,https://fta.ektv.in/live/710/master.m3u8
+Indian News,Hornbill TV,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/710/master.m3u8
 Indian News,Hornbill TV,ok,,iptv-org,https://mumt01.tangotv.in/O5aw8Zn3HORNBILLTV/index.m3u8
 Indian News,Hornbill TV,ok,,iptv-org,https://d1msejlow1t3l4.cloudfront.net/fta/hornbilltv/playlist.m3u8
 Indian News,Hornbill TV,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1463/master.m3u8
@@ -778,12 +777,12 @@ Indian News,India Daily Live,ok,,iptv-org,https://indiadaily.ottlive.co.in/india
 Indian News,India Daily Live,ok,,iptv-org,https://vglivessai.akamaized.net/ptnr-lg/title-India_Daily_24*7/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/594fc7fe-7762-4362-aba6-f3958757b8c5/index.m3u8
 Indian News,India Daily Live,ok,,iptv-org,https://cdn.ottlive.co.in/indiadailylive/index.m3u8
 Indian News,India Daily Live,ok,,iptv-org,https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/60d22520-d44d-48a5-b1f1-75d2742ad209/index.m3u8
-Indian News,India News,ok,,iptv-org,https://fta.ektv.in/live/297/master.m3u8
+Indian News,India News,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/297/master.m3u8
 Indian News,India News,skipped,failed at home,iptv-org,https://mumt03.tangotv.in/Dsly5z3HINDIANEWS/index.m3u8
 Indian News,India News,ok,,iptv-org,https://samitaorigin.tangotv.in/INDIANEWS/SAMITAORIGIN/index.m3u8
-Indian News,India News Haryana,ok,,iptv-org,https://fta.ektv.in/live/590/master.m3u8
-Indian News,India News Madhya Pradesh/Chhattisgarh,ok,,iptv-org,https://fta.ektv.in/live/600/master.m3u8
-Indian News,India News Rajasthan,ok,,iptv-org,https://fta.ektv.in/live/601/master.m3u8
+Indian News,India News Haryana,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/590/master.m3u8
+Indian News,India News Madhya Pradesh/Chhattisgarh,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/600/master.m3u8
+Indian News,India News Rajasthan,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/601/master.m3u8
 Indian News,India News Uttar Pradesh,skipped,failed at home,iptv-org,https://fta.ektv.in/live/304/master.m3u8
 Indian News,India TV,ok,,iptv-org,https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8
 Indian News,India TV,ok,,iptv-org,https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
@@ -801,14 +800,14 @@ Indian News,India Voice,ok,,iptv-org,https://fta.ektv.in/live/94/94_0.m3u8
 Indian News,India Voice,ok,,iptv-org,https://mumt04.tangotv.in/m18aqlK4INDIAVOICE/index.m3u8
 Indian News,Indywood TV,ok,,iptv-org,https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
 Indian News,JK 24x7 News,ok,,iptv-org,https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
-Indian News,Janta TV,ok,,iptv-org,https://fta.ektv.in/live/106/106_0.m3u8
+Indian News,Janta TV,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/106/106_0.m3u8
 Indian News,Jantantra TV,ok,,iptv-org,https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8
 Indian News,Jantantra TV,ok,,iptv-org,https://mumt05.tangotv.in/87NeALx2JANTANTRA/index.m3u8
 Indian News,K News India,ok,,iptv-org,https://fta.ektv.in/live/100/100_0.m3u8
 Indian News,K News India,unsure,HTTP 403,iptv-org,https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8
 Indian News,KBC News,dead,HTTP 404,iptv-org,https://stream.ottlive.co.in/kbcnews/index.m3u8
 Indian News,KBP Times,ok,,iptv-org,https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
-Indian News,Kadak,unsure,IncompleteRead IncompleteRead(8426 bytes read),iptv-org,https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
+Indian News,Kadak,ok,,iptv-org,https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
 Indian News,Kashish News,ok,,iptv-org,https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
 Indian News,Kashish News,ok,,iptv-org,https://fta.ektv.in/live/597/master.m3u8
 Indian News,Khabar Fast,ok,,iptv-org,https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -830,10 +829,10 @@ Indian News,NDTV,ok,,iptv-org,https://web-ndtv24x7-uk.akamaized.net/hls/live/210
 Indian News,NDTV,ok,,iptv-org,https://web-ndtv24x7-us.akamaized.net/hls/live/2109282/ndtv24x7us/master.m3u8
 Indian News,NDTV,ok,,iptv-org,https://yupprestreamliveus.akamaized.net/v1/vglive-sk-401405/0194a671d8dd1ebd416a3e0a8a4524/0194a67abb941ebd47043cd206ba4f/main.m3u8
 Indian News,NDTV,ok,,iptv-org,https://cdn.pishow.tv/ott/live/315/master.m3u8
-Indian News,NDTV,ok,,iptv-org,https://fta.ektv.in/live/107/107_0.m3u8
+Indian News,NDTV,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/107/107_0.m3u8
 Indian News,NDTV 24x7,ok,,iptv-org,https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
 Indian News,NDTV India,skipped,failed at home,iptv-org,https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
-Indian News,NDTV India,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/NDTVIndia/index.m3u8
+Indian News,NDTV India,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/NDTVIndia/index.m3u8
 Indian News,NDTV India,ok,,iptv-org,http://58.147.140.106:8000/play/a0fn/index.m3u8
 Indian News,NDTV India,ok,,iptv-org,https://cdn.pishow.tv/ott/live/299/master.m3u8
 Indian News,NDTV India,skipped,failed at home,iptv-org,https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8
@@ -846,7 +845,7 @@ Indian News,NDTV Madhya Pradesh Chhattisgarh,ok,,iptv-org,https://mumt06.tangotv
 Indian News,NDTV Profit,ok,,iptv-org,https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8
 Indian News,NDTV Profit,ok,,iptv-org,https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
 Indian News,NDTV Profit,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1287/master.m3u8
-Indian News,NDTV Rajasthan,ok,,iptv-org,https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8
+Indian News,NDTV Rajasthan,dead,HTTP 404,iptv-org,https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8
 Indian News,NDTV Rajasthan,ok,,iptv-org,https://vg-ndtvlive.akamaized.net/ptnr-yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-753641/main.m3u8
 Indian News,NDTV Rajasthan,ok,,iptv-org,https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/46b5543f-e66f-40c7-a687-1ce4e7ecb4f4/main.m3u8
 Indian News,NDTV Rajasthan,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1489/master.m3u8
@@ -919,12 +918,12 @@ Indian News,News9Live,ok,,iptv-org,https://bharatvarshnews9.akamaized.net/ts-ap-
 Indian News,News9Live,ok,,iptv-org,https://d2s9bukq38y039.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/news9_live/amg01106c3/hls.m3u8
 Indian News,News9Live,ok,,iptv-org,https://mumt01.tangotv.in/O5aw8Zn3NEWS9/index.m3u8
 Indian News,News9Live,ok,,iptv-org,https://vg-tv9yupp.vgcdn.net/vglive-sk-526536/v1/019e01ace8511ea540a871e333268/019e01ad3da31ea55784752988551/main.m3u8
-Indian News,News9Live,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/News9/index.m3u8
+Indian News,News9Live,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/News9/index.m3u8
 Indian News,NewsX,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1765/master.m3u8
-Indian News,NewsX,ok,,iptv-org,https://fta.ektv.in/live/603/master.m3u8
+Indian News,NewsX,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/603/master.m3u8
 Indian News,NewsX,ok,,iptv-org,https://mumt01.tangotv.in/O5aw8Zn3NEWSX/index.m3u8
 Indian News,NewsX World,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1049/master.m3u8
-Indian News,NewsX World,ok,,iptv-org,https://fta.ektv.in/live/610/master.m3u8
+Indian News,NewsX World,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/610/master.m3u8
 Indian News,NewsX World,skipped,failed at home,iptv-org,https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8
 Indian News,NewsX World,ok,,iptv-org,https://samitaorigin.tangotv.in/NEWSXWORLD/SAMITAORIGIN/index.m3u8
 Indian News,Non Stop Bharat,unsure,HTTP 403,iptv-org,https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8
@@ -943,7 +942,7 @@ Indian News,Prudent Media,ok,,iptv-org,https://prudentmcdn.rixcast.com/prudentm.
 Indian News,Public First,ok,,iptv-org,http://103.175.73.12:8080/live/237/237_0.m3u8
 Indian News,Public First,ok,,iptv-org,https://samitaorigin.tangotv.in/PUBLICFIRST/SAMITAORIGIN/index.m3u8
 Indian News,Pulse 24,ok,,iptv-org,https://stream.ottlive.co.in/pulse24news/index.m3u8
-Indian News,RT India,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
+Indian News,RT India,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
 Indian News,RT India,ok,,iptv-org,https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8
 Indian News,Republic Bharat,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1053/master.m3u8
 Indian News,Republic Bharat,ok,,iptv-org,https://fta.ektv.in/live/296/master.m3u8
@@ -963,7 +962,7 @@ Indian News,Sach Bedhadak,ok,,iptv-org,https://sbnews.nexcdn.online/sbnews/live/
 Indian News,Sadhna News Madhya Pradesh/Chhattisgarh,ok,,iptv-org,https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8
 Indian News,Sadhna Plus News,skipped,failed at home,iptv-org,https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8
 Indian News,Sahana News,skipped,failed at home,iptv-org,https://mumt03.tangotv.in/Dsly5z3HSAHANANEWS/index.m3u8
-Indian News,Samachar Plus 24x7,ok,,iptv-org,https://fta.ektv.in/live/589/master.m3u8
+Indian News,Samachar Plus 24x7,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/589/master.m3u8
 Indian News,Samachar Plus 24x7,ok,,iptv-org,https://mumt05.tangotv.in/87NeALx2VERTENTSAMACHARPLUS/index.m3u8
 Indian News,Sudarshan News,ok,,iptv-org,https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8
 Indian News,Sudarshan News,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1516/master.m3u8
@@ -1027,14 +1026,14 @@ Indian News,Zee News,skipped,failed at home,iptv-org,https://mumt07.tangotv.in/z
 Indian News,Zee Rajasthan,ok,,iptv-org,https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8
 Indian News,Zee Uttar Pradesh/Uttarakhand,ok,,iptv-org,https://duw35ict5q7th.cloudfront.net/index_3.m3u8
 Indian News,Zee Uttar Pradesh/Uttarakhand,unsure,HTTP 403,iptv-org,https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8
-News,ABC News,ok,,iptv-org,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+News,ABC News,unsure,IncompleteRead IncompleteRead(848 bytes read),iptv-org,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 News,ABC News,ok,,iptv-org,https://c.mjh.nz/abc-news.m3u8
-News,ABC News,ok,,iptv-org,https://stream.ottlive.co.in/abcnews/index.m3u8
+News,ABC News,dead,HTTP 404,iptv-org,https://stream.ottlive.co.in/abcnews/index.m3u8
 News,ABC News Live,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
 News,ABC News Live,skipped,failed at home,iptv-org,https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
 News,ABC News Live,skipped,failed at home,free-tv,https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
 News,Africanews English,ok,,iptv-org,https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
-News,Africanews English,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/AfricaNews/index.m3u8
+News,Africanews English,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/AfricaNews/index.m3u8
 News,Al Jazeera,ok,,iptv-org,https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 News,Al Jazeera,ok,,iptv-org,https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8
 News,Al Jazeera,ok,,iptv-org,https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
@@ -1057,7 +1056,7 @@ News,Arirang TV,ok,,iptv-org,https://amdlive-ch03-ctnd-com.akamaized.net/arirang
 News,Arirang TV,ok,,iptv-org,https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
 News,Arirang TV,ok,,iptv-org,https://dash3.antik.sk/live/test_arirang/playlist.m3u8
 News,BBC News,ok,,iptv-org,https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
-News,BBC News,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
+News,BBC News,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
 News,BBC News,ok,,iptv-org,https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 News,BBC News,ok,,iptv-org,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8
 News,BBC News,ok,,iptv-org,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_sd_abr_v2.m3u8
@@ -1079,8 +1078,8 @@ News,Bloomberg Originals,ok,,iptv-org,https://www.bloomberg.com/media-manifest/s
 News,Bloomberg Originals,skipped,failed at home,iptv-org,https://d3qwwydnxv5vo9.cloudfront.net/v1/bloomberg_quicktake_3/samsungheadend_us/latest/main/hls/playlist.m3u8
 News,Bloomberg Originals,ok,,iptv-org,https://2fa38f3b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQmxvb21iZXJnT3JpZ2luYWxzLTFfSExT/playlist.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://bloomberg.com/media-manifest/streams/aus.m3u8
-News,Bloomberg TV,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-62b976b93279cb000772c6f9.m3u8
-News,Bloomberg TV,ok,,iptv-org,https://jmp2.uk/plu-61de991729cd4a00079f812b.m3u8
+News,Bloomberg TV,ok,,iptv-org,https://jmp2.uk/plu-62b976b93279cb000772c6f9.m3u8
+News,Bloomberg TV,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-61de991729cd4a00079f812b.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://bloomberg.com/media-manifest/streams/asia.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://bloomberg.com/media-manifest/streams/asia-event.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://cdn4.skygo.mn/live/disk1/Bloomberg/HLSv3-FTA/Bloomberg.m3u8
@@ -1092,21 +1091,21 @@ News,Bloomberg TV,ok,,iptv-org,https://bloomberg.com/media-manifest/streams/eu.m
 News,Bloomberg TV,ok,,iptv-org,https://jmp2.uk/plu-61559552dd585f0007321eca.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8
 News,Bloomberg TV,ok,,iptv-org,http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
-News,Bloomberg TV,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
+News,Bloomberg TV,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://tvsen6.aynaott.com/bloombergtv/index.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://66e4bbba.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnVFZQbHVzX0hMUw/playlist.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://bloomberg.com/media-manifest/streams/us.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://bloomberg.com/media-manifest/streams/us-event.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://bloomberg.com/media-manifest/streams/politics.m3u8
 News,Bloomberg TV,ok,,iptv-org,https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8
-News,Bloomberg TV,ok,,iptv-org,http://94.130.33.171:8089/78/index.m3u8
+News,Bloomberg TV,unsure,timed out,iptv-org,http://94.130.33.171:8089/78/index.m3u8
 News,Bloomberg TV,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-54ff7ba69222cb1c2624c584.m3u8
 News,Bloomberg TV,skipped,failed at home,iptv-org,https://d2d98ykcmmhgd4.cloudfront.net/v1/bloomberg_bloombergtv_2/samsungheadend_us/latest/main/hls/playlist.m3u8
-News,CBS News 24/7,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
-News,CBS News 24/7,ok,,iptv-org,https://jmp2.uk/plu-62441d6ded1827000763dcda.m3u8
-News,CBS News 24/7,ok,,iptv-org,https://jmp2.uk/plu-61e82af27027f9000753c6e4.m3u8
+News,CBS News 24/7,ok,,iptv-org,https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
+News,CBS News 24/7,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-62441d6ded1827000763dcda.m3u8
+News,CBS News 24/7,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-61e82af27027f9000753c6e4.m3u8
 News,CBS News 24/7,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6231ede1be5b460007f91bc1.m3u8
-News,CBS News 24/7,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6231ec93779a9d00079ba8e2.m3u8
+News,CBS News 24/7,ok,,iptv-org,https://jmp2.uk/plu-6231ec93779a9d00079ba8e2.m3u8
 News,CBS News 24/7,ok,,iptv-org,https://jmp2.uk/plu-6231ec4b62cd1f0007093c7b.m3u8
 News,CBS News 24/7,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6231e909bc960f00075d8e7c.m3u8
 News,CBS News 24/7,ok,,iptv-org,https://jmp2.uk/plu-6231e9b7f6deff00074674f4.m3u8
@@ -1139,15 +1138,19 @@ News,CNBC Mongolia,ok,,iptv-org,https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/
 News,CNBC TV18,ok,,iptv-org,https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
 News,CNBC TV18 Prime HD,ok,,iptv-org,https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
 News,CNBC UK,skipped,failed at home,iptv-org,https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8
-News,CNBC UK,ok,,iptv-org,http://94.130.33.171:8089/202/index.m3u8
+News,CNBC UK,unsure,timed out,iptv-org,http://94.130.33.171:8089/202/index.m3u8
 News,CNBC UK,ok,,iptv-org,https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 News,CNN,skipped,failed at home,iptv-org,https://tvsen6.aynaott.com/cnn/index.m3u8
 News,CNN,ok,,iptv-org,https://p13.usnlive.com/stream/cnn.m3u8
 News,CNN,skipped,failed at home,iptv-org,http://212.5.144.156:8080/cnn/index.m3u8
 News,CNN,skipped,failed at home,iptv-org,https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8
 News,CNN,ok,,iptv-org,https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_3_1928000.m3u8
-News,CNN Headlines,unsure,HTTP 403,iptv-org,https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8
 News,CNN Headlines,skipped,failed at home,iptv-org,https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8
+News,CNN Headlines International,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8
+News,CNN Headlines International,ok,,iptv-org,https://jmp2.uk/plu-66c45b36a72e7b0008a2b291.m3u8
+News,CNN Headlines International,ok,,iptv-org,https://jmp2.uk/plu-66c45ba803e3b20008d8c294.m3u8
+News,CNN Headlines International,ok,,iptv-org,https://jmp2.uk/plu-66dff9d46ad04d0008fda4de.m3u8
+News,CNN Headlines International,unsure,HTTP 403,iptv-org,https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8
 News,CNN International,ok,,iptv-org,https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 News,CNN International,ok,,iptv-org,https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 News,CNN International,ok,,iptv-org,http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8
@@ -1167,7 +1170,7 @@ News,DW,skipped,failed at home,iptv-org,https://cdn-7.pishow.tv/live/431/master.
 News,DW,ok,,iptv-org,https://fta.ektv.in/live/116/116_0.m3u8
 News,DW,ok,,iptv-org,https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8
 News,DW,ok,,iptv-org,https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
-News,Euronews English,ok,,iptv-org,https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
+News,Euronews English,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
 News,Euronews English,ok,,iptv-org,https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
 News,Euronews English,ok,,iptv-org,https://jmp2.uk/plu-61de90a47365340007f77c27.m3u8
 News,Euronews English,ok,,iptv-org,https://dash4.antik.sk/live/test_euronews/playlist.m3u8
@@ -1178,9 +1181,6 @@ News,Fox Weather,ok,,iptv-org,https://aka-live1050.delivery.roku.com/2ff50939-34
 News,Fox Weather,ok,,iptv-org,https://247wlive.foxweather.com/stream/index.m3u8
 News,Fox Weather,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-640a68880e884c0009979cc2.m3u8
 News,Fox Weather,skipped,failed at home,iptv-org,https://pb-hum8cczphcrpf.akamaized.net/FOX_Weather.m3u8
-News,Fox Weather,ok,,iptv-org,https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
-News,Fox Weather,skipped,failed at home,iptv-org,https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8
-News,Fox Weather,ok,,iptv-org,https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8
 News,Fox Weather,ok,,iptv-org,https://amg01542-foxweatherllc-weather-vizious-exojt.amagi.tv/playlist/amg01542-foxweatherllc-weather-vizious/playlist.m3u8
 News,France 24,unsure,ValueError not a playlist,iptv-org,https://france24.lls.pbs.org/index.m3u8
 News,France 24,unsure,HTTP 502,iptv-org,https://freem3u.xyz/api/live/play.m3u8?vid=96
@@ -1189,7 +1189,7 @@ News,France 24,ok,,iptv-org,https://live.france24.com/hls/live/2037218/F24_EN_HI
 News,France 24,ok,,iptv-org,http://170.83.16.50/FRANCE_24/index.m3u8
 News,France 24,ok,,iptv-org,https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8
 News,France 24,ok,,iptv-org,https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
-News,France 24,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/france24/index.m3u8
+News,France 24,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/france24/index.m3u8
 News,France 24,ok,,iptv-org,https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8
 News,France 24,ok,,iptv-org,https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8
 News,France 24,ok,,iptv-org,https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_500.m3u8
@@ -1206,11 +1206,13 @@ News,GB News,ok,,iptv-org,https://hlspackager.akamaized.net/live/DB/GB_NEWS/HLS/
 News,GB News,ok,,iptv-org,https://live-gbnews-ssai-test.simplestreamcdn.com/v1/master/82267e84b9e5053b3fd0ade12cb1a146df74169a/gbnews-live-TEST/index.m3u8
 News,GB News,ok,,iptv-org,https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
 News,GB News,ok,,iptv-org,https://live-gbnews.simplestreamcdn.com/s3/gbnews_subs/index.m3u8
-News,GB News,ok,,iptv-org,http://94.130.33.171:8089/178/index.m3u8
+News,GB News,unsure,timed out,iptv-org,http://94.130.33.171:8089/178/index.m3u8
 News,GB News,ok,,iptv-org,https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
 News,GB News,skipped,failed at home,iptv-org,https://amg01076-lightningintern-gbnews-samsunguk-0lu52.amagi.tv/playlist.m3u8
 News,GB News,ok,,iptv-org,https://a-cdn.klowdtv.com/live3/gbnews_720p/playlist.m3u8
 News,GB News,skipped,failed at home,iptv-org,https://amg01076-lightning-amg01076c7-klowdtv-us-2128.playouts.now.amagi.tv/playlist/amg01076-lightning-gbnews-klowdtvus/playlist.m3u8
+News,Global News Saskatoon,ok,,free-tv,https://jmp2.uk/plu-62cc00359cb58900088dc840.m3u8
+News,Global News Winnipeg,ok,,free-tv,https://jmp2.uk/plu-62cc0120880c890007191016.m3u8
 News,LiveNOW from FOX,ok,,iptv-org,https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
 News,LiveNOW from FOX,ok,,iptv-org,https://amg00488-foxdigital-livenowbyfox-lgus-y0a81.amagi.tv/playlist/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8
 News,LiveNOW from FOX,ok,,iptv-org,https://vid.hls.protv.ro/liveibu5/liveibu5_highw/index.m3u8?1
@@ -1264,7 +1266,7 @@ News,Scripps News,ok,,iptv-org,https://c58daada.wurl.com/master/f36d25e7e52f1ba8
 News,Sky News,ok,,iptv-org,https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 News,Sky News Weather,skipped,failed at home,free-tv,https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 News,TRT World,ok,,iptv-org,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
-News,TRT World,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
+News,TRT World,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
 News,TRT World,ok,,iptv-org,https://cdn.pishow.tv/ott/live/266/master.m3u8
 News,TRT World,ok,,iptv-org,https://fta.ektv.in/live/416/master.m3u8
 News,TRT World,ok,,iptv-org,https://tv-trtworld.medya.trt.com.tr/master.m3u8
@@ -1290,7 +1292,7 @@ News,i24NEWS English World,ok,,iptv-org,https://i24newsenglish-cdn.encoders.imme
 News,i24NEWS English World,skipped,failed at home,free-tv,https://bcovlive-a.akamaihd.net/6e3dd61ac4c34d6f8fb9698b565b9f50/eu-central-1/5377161796001/playlist-all_dvr.m3u8
 Cartoon,10 Shake,skipped,failed at home,free-tv,https://i.mjh.nz/.r/10shake-nsw.m3u8
 Cartoon,90's Kids,ok,,iptv-org,https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
-Cartoon,90s Kids TV 2,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
+Cartoon,90s Kids TV 2,ok,,iptv-org,https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
 Cartoon,9Go!,skipped,failed at home,iptv-org,https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8
 Cartoon,9Go!,ok,,free-tv,https://i.mjh.nz/.r/go-nsw.m3u8
 Cartoon,ABC Entertains,ok,,iptv-org,https://c.mjh.nz/abc-me.m3u8
@@ -1334,18 +1336,19 @@ Cartoon,Discovery Kids,ok,,iptv-org,http://45.251.32.131:8096/DISCOVERY_KIDS/ind
 Cartoon,Disney International HD,ok,,iptv-org,http://58.147.140.106:8000/play/a0bi/index.m3u8
 Cartoon,Disney Junior,ok,,iptv-org,https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
 Cartoon,Disney Junior,skipped,failed at home,iptv-org,https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8
-Cartoon,Dora TV,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
+Cartoon,Dora TV,ok,,iptv-org,https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
 Cartoon,DreamWorks Channel Asia,skipped,failed at home,iptv-org,https://cdn12.178.indevs.in/163189/dreamworks
 Cartoon,Epic Kids,ok,,iptv-org,https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
 Cartoon,Forever Kids,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8
-Cartoon,Garfield and Friends,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8
+Cartoon,Garfield and Friends,ok,,iptv-org,https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8
 Cartoon,Garfield and Friends,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-60faf9ddfcc1f200070a5932.m3u8
 Cartoon,Giggle Mug,dead,HTTP 404,iptv-org,https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8
 Cartoon,Giggle Mug,ok,,iptv-org,https://tvsen6.aynaott.com/ytv/index.m3u8
 Cartoon,Green Gold TV,ok,,iptv-org,https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
-Cartoon,HappyKids,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8
+Cartoon,HappyKids,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8
 Cartoon,HappyKids,ok,,iptv-org,https://dil9xdvretp0f.cloudfront.net/index.m3u8
 Cartoon,Hasbro Legends,skipped,failed at home,iptv-org,https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8
+Cartoon,JimJam MEA,ok,,iptv-org,http://204.152.198.164:520/stream/pruebas/jimjamme/master.m3u8
 Cartoon,Kartoon Channel!,ok,,iptv-org,https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
 Cartoon,Kartoon Channel!,ok,,iptv-org,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-kartoonchannel-samsungnz/playlist.m3u8
 Cartoon,Kartoon Channel!,ok,,iptv-org,https://hlspackager.akamaized.net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL.m3u8
@@ -1363,7 +1366,7 @@ Cartoon,Lost Cartoon Treasures,skipped,failed at home,iptv-org,https://playout.v
 Cartoon,Lucas & Friends,skipped,failed at home,iptv-org,https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8
 Cartoon,MeTV Toons,ok,,iptv-org,https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
 Cartoon,Minimax CEE,ok,,iptv-org,http://88.212.15.50/live/test_minimax/playlist.m3u8
-Cartoon,Moonbug Kids,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8
+Cartoon,Moonbug Kids,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8
 Cartoon,Moonbug Kids,ok,,iptv-org,https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
 Cartoon,Moonbug Kids,ok,,iptv-org,https://moonbug-rokuus.amagi.tv/playlist.m3u8
 Cartoon,Moonbug Kids,ok,,iptv-org,https://dq2a9ghraf7sw.cloudfront.net/Moonbug.m3u8
@@ -1415,6 +1418,7 @@ Cartoon,Ryan and Friends,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-5fb584b761
 Cartoon,Ryan and Friends,skipped,failed at home,iptv-org,https://d3a0tomzw8z726.cloudfront.net/Ryan_and_Friends.m3u8
 Cartoon,Ryan and Friends,skipped,failed at home,iptv-org,https://pocketwat-ryan-friends-vizio-fr7uq.amagi.tv/playlist/pocketwat-ryan-friends-vizio/playlist.m3u8
 Cartoon,Skwad Play,ok,,iptv-org,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
+Cartoon,Sky Kids,ok,,iptv-org,http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 Cartoon,Smurf TV,dead,"recording, not live",iptv-org,https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
 Cartoon,Smurf TV,ok,,iptv-org,https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
 Cartoon,Sonic TV,ok,,iptv-org,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
@@ -1446,13 +1450,13 @@ Cartoon,Toonami Aftermath,skipped,failed at home,iptv-org,http://api.toonamiafte
 Cartoon,Toonami Aftermath,skipped,failed at home,iptv-org,http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
 Cartoon,Totally Turtles,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-62e95265c9fd030007268fb9.m3u8
 Cartoon,Totally Turtles,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
-Cartoon,Unique TV,ok,,iptv-org,https://fta.ektv.in/live/688/master.m3u8
+Cartoon,Unique TV,dead,HTTP 404,iptv-org,https://fta.ektv.in/live/688/master.m3u8
 Cartoon,Unique TV,ok,,iptv-org,https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
 Cartoon,Watch it KID!,ok,,iptv-org,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
-Cartoon,Yu-Gi-Oh!,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-63988a50be012600070f5db3.m3u8
-Cartoon,Yu-Gi-Oh!,ok,,iptv-org,https://jmp2.uk/plu-642d4493aa2d690008f0a03f.m3u8
+Cartoon,Yu-Gi-Oh!,ok,,iptv-org,https://jmp2.uk/plu-63988a50be012600070f5db3.m3u8
+Cartoon,Yu-Gi-Oh!,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-642d4493aa2d690008f0a03f.m3u8
 Cartoon,Yu-Gi-Oh!,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-63eb96754e83e70008ab8941.m3u8
-Cartoon,Yu-Gi-Oh!,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6130d9c712c2b000070abb50.m3u8
+Cartoon,Yu-Gi-Oh!,ok,,iptv-org,https://jmp2.uk/plu-6130d9c712c2b000070abb50.m3u8
 Cartoon,Yu-Gi-Oh!,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-63eb82e24e83e70008ab735f.m3u8
 Cartoon,Yu-Gi-Oh!,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-5fceaab478f2af00080ff51f.m3u8
 Cartoon,Yu-Gi-Oh!,ok,,iptv-org,https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
@@ -1483,6 +1487,7 @@ Documentary,Atlas,ok,,iptv-org,https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 Documentary,Autentic History,ok,,iptv-org,https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
 Documentary,Autentic History,ok,,iptv-org,https://autentic-autentichistory-1-gb.samsung.wurl.tv/playlist.m3u8
 Documentary,BBC Earth,ok,,iptv-org,https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
+Documentary,BBC Earth,unsure,TimeoutError The read operation timed out,iptv-org,https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174
 Documentary,BBC Earth,skipped,failed at home,iptv-org,https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8
 Documentary,BBC Earth,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
 Documentary,BBC Earth,skipped,failed at home,iptv-org,https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8
@@ -1490,7 +1495,7 @@ Documentary,BBC Earth,ok,,iptv-org,https://amg00793-amg00793c6-vizio-us-2670.pla
 Documentary,BBC Earth,ok,,iptv-org,https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 Documentary,BBC Four,ok,,iptv-org,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 Documentary,BBC Four,ok,,iptv-org,http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
-Documentary,BBC Four,ok,,iptv-org,http://94.130.33.171:8089/34/index.m3u8
+Documentary,BBC Four,unsure,timed out,iptv-org,http://94.130.33.171:8089/34/index.m3u8
 Documentary,BBC Four,skipped,failed at home,iptv-org,https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/mobile_wifi_main_hd_abr_v2.m3u8
 Documentary,BBC Four,skipped,failed at home,iptv-org,https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/pc_hd_abr_v2.m3u8
 Documentary,BBC Four,skipped,failed at home,free-tv,https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.m3u8
@@ -1505,7 +1510,7 @@ Documentary,Court TV,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-5dae0b4841a7d0
 Documentary,Court TV,skipped,failed at home,iptv-org,https://pb-2rv53xe17yzvq.akamaized.net/Court_TV_US.m3u8
 Documentary,Court TV,ok,,iptv-org,https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8
 Documentary,Court TV,ok,,iptv-org,https://wurlewscripps.global.transmit.live/hls/6913ad861e71ac7d1225dd7c/v1/scripps_courttv_2/vizio_us/latest/main/hls/playlist.m3u8
-Documentary,Crime 360,ok,,iptv-org,https://jmp2.uk/plu-657880c46e4f6a00087404d0.m3u8
+Documentary,Crime 360,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-657880c46e4f6a00087404d0.m3u8
 Documentary,Crime 360,ok,,iptv-org,https://94a3e237.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0NyaW1lMzYwX0hMUw/playlist.m3u8
 Documentary,Crime 360,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6578848a6e4f6a0008741910.m3u8
 Documentary,Crime 360,ok,,iptv-org,https://jmp2.uk/plu-6578875614fbe400086e319e.m3u8
@@ -1521,14 +1526,15 @@ Documentary,Dateline 24/7,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-637413d85
 Documentary,Dateline 24/7,skipped,failed at home,iptv-org,https://pb-cpf6bqkmt2btj.akamaized.net/master.m3u8
 Documentary,Deadly Women,ok,,iptv-org,https://jmp2.uk/plu-5ca1df0d50be2571e393ad31.m3u8
 Documentary,Deadly Women,ok,,iptv-org,https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8
+Documentary,Discovery Science Europe,ok,,iptv-org,http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8
 Documentary,DocuBay TV,ok,,iptv-org,https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
 Documentary,DocuBox,ok,,iptv-org,https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 Documentary,Documentary+,ok,,iptv-org,https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
 Documentary,Documentary+,skipped,failed at home,iptv-org,https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8
 Documentary,Docurama,skipped,failed at home,free-tv,https://cinedigm.vo.llnwd.net/conssui/amagi_hls_data_xumo1234A-docuramaA/CDN/master.m3u8
 Documentary,Epic Crimes,ok,,iptv-org,https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
-Documentary,FBI Files,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8
-Documentary,FBI Files,ok,,iptv-org,https://jmp2.uk/plu-61814659533163000748aa04.m3u8
+Documentary,FBI Files,ok,,iptv-org,https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8
+Documentary,FBI Files,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-61814659533163000748aa04.m3u8
 Documentary,FBI Files,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-61815067b9802500076e16e0.m3u8
 Documentary,FBI Files,ok,,iptv-org,https://jmp2.uk/plu-61814b9a9704450007e52316.m3u8
 Documentary,FBI Files,ok,,iptv-org,https://jmp2.uk/plu-5cb6f6f9a461406ffe4022cf.m3u8
@@ -1555,7 +1561,7 @@ Documentary,InWonder,skipped,failed at home,iptv-org,https://amg00861-amg00861c4
 Documentary,InWonder,skipped,failed at home,iptv-org,https://amg00861-terninternation-inwonderushd-samsungus-gqtpa.amagi.tv/playlist/amg00861-terninternation-inwonderushd-samsungus/playlist.m3u8
 Documentary,InWonder,ok,,iptv-org,https://amg00861-amg00861c9-stirr-us-8243.playouts.now.amagi.tv/playlist.m3u8
 Documentary,India TV Aap Ki Adalat,skipped,failed at home,iptv-org,https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8
-Documentary,Ink Master,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-655f2d713944b60008bc7e90.m3u8
+Documentary,Ink Master,ok,,iptv-org,https://jmp2.uk/plu-655f2d713944b60008bc7e90.m3u8
 Documentary,Ink Master,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-60807fd5db701400078219c2.m3u8
 Documentary,Investigation Discovery,ok,,iptv-org,http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8
 Documentary,Investigation Discovery,ok,,iptv-org,http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
@@ -1584,7 +1590,7 @@ Documentary,NatureTime,ok,,iptv-org,https://amg00090-blueantllc-lovenatureau-sam
 Documentary,NatureTime,skipped,failed at home,iptv-org,https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
 Documentary,On The Case,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-62cd971cec90c20007081050.m3u8
 Documentary,On The Case,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-62cd9f1cda044a00077b8f41.m3u8
-Documentary,On The Case,ok,,iptv-org,https://jmp2.uk/plu-62cdad7b5c38c00007f566c2.m3u8
+Documentary,On The Case,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-62cdad7b5c38c00007f566c2.m3u8
 Documentary,On The Case,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-615af74dfe3d8e0007524511.m3u8
 Documentary,Pluto TV Alien Invasion,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8
 Documentary,Pluto TV American True Crime,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-692ebafce72f03e07e7df985.m3u8
@@ -1637,7 +1643,7 @@ English Movies,50 Cent Action,ok,,iptv-org,https://jmp2.uk/plu-68487fb3f212bedac
 English Movies,50 Cent Action,skipped,failed at home,iptv-org,https://amg00353-amg00353c49-vizio-us-7989.playouts.now.amagi.tv/playlist.m3u8
 English Movies,70s Cinema,ok,,iptv-org,https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
 English Movies,80s Rewind,ok,,iptv-org,https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
-English Movies,90s Throwback,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
+English Movies,90s Throwback,ok,,iptv-org,https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
 English Movies,AMC Europe,ok,,iptv-org,http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 English Movies,AMC Europe,ok,,iptv-org,http://88.212.7.14/live/amc_hun/index.m3u8
 English Movies,AMC Europe,ok,,iptv-org,http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
@@ -1655,7 +1661,7 @@ English Movies,BET Cinema,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-58af4c093
 English Movies,BET Comedy Movies,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
 English Movies,BET Visionaries,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
 English Movies,Battlestar Galactica,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8
-English Movies,Bonanza,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
+English Movies,Bonanza,ok,,iptv-org,https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
 English Movies,Bonanza,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
 English Movies,CTB Perth Movies Channel,skipped,failed at home,iptv-org,https://movies.ctbperth.net.au/hls/stream.m3u8
 English Movies,Charge!,ok,,iptv-org,https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
@@ -1690,7 +1696,7 @@ English Movies,GREAT! movies,skipped,failed at home,iptv-org,https://amg01753-na
 English Movies,GREAT! movies,ok,,iptv-org,https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 English Movies,GREAT! romance,skipped,failed at home,iptv-org,https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8
 English Movies,GREAT! romance,ok,,iptv-org,https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
-English Movies,Girlfriends Films,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8
+English Movies,Girlfriends Films,ok,,iptv-org,https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8
 English Movies,Gravitas Movies,ok,,iptv-org,https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
 English Movies,HBO Asia,skipped,failed at home,iptv-org,https://tinyurl.com/yn3d3rmd
 English Movies,HBO Asia,unsure,ValueError not a playlist,iptv-org,https://tinyurl.com/HBOAsiaSD
@@ -1698,7 +1704,7 @@ English Movies,HBO Signature Latin America,unsure,HTTP 403,iptv-org,https://bant
 English Movies,Hallmark Movies & More,ok,,iptv-org,https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 English Movies,Hallmark Movies & More,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-628e685ba3811100070551a8.m3u8
 English Movies,Hallmark Movies & More,skipped,failed at home,iptv-org,https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
-English Movies,Hallmark Mystery,ok,,iptv-org,http://41.205.93.154/HALLMARK/index.m3u8
+English Movies,Hallmark Mystery,dead,HTTP 404,iptv-org,http://41.205.93.154/HALLMARK/index.m3u8
 English Movies,HerSphere,skipped,failed at home,iptv-org,https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8
 English Movies,IFC,ok,,iptv-org,http://23.237.104.106:8080/USA_IFC/index.m3u8
 English Movies,KCM,ok,,iptv-org,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
@@ -1708,7 +1714,7 @@ English Movies,Maverick Black Cinema,ok,,iptv-org,https://maverick-maverick-blac
 English Movies,Maverick Black Cinema,ok,,iptv-org,https://maverick-maverick-black-cinema-1-us.samsung.wurl.tv/playlist.m3u8
 English Movies,Maverick Black Cinema,ok,,iptv-org,https://wurlmaverickentertainment.global.transmit.live/hls/699df6f877454f2624d7653d/playlist.m3u8
 English Movies,MovieSphere,ok,,iptv-org,https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
-English Movies,MovieSphere,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
+English Movies,MovieSphere,ok,,iptv-org,https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
 English Movies,MovieSphere,skipped,failed at home,iptv-org,https://amg00353-amg00353c32-samsung-nz-3588.playouts.now.amagi.tv/playlist.m3u8
 English Movies,MovieSphere,ok,,iptv-org,https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
 English Movies,MovieSphere,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-645e7828e1979c00087b75b4.m3u8
@@ -1796,7 +1802,9 @@ English Movies,Tribeca Channel,ok,,iptv-org,https://amg02042-amg02042c43-vizio-u
 English Movies,Tribeca Channel,ok,,iptv-org,https://amg02507-giantpictures-tribeca-xumo-ey2b7.amagi.tv/playlist.m3u8
 English Movies,USA Network,skipped,failed at home,iptv-org,http://200.32.231.178/USA_NETWORK/index.m3u8
 English Movies,Universal Cinema,skipped,failed at home,iptv-org,http://45.167.1.138:8000/play/a06m
+English Movies,Universal Cinema,ok,,iptv-org,http://45.130.161.15:8000/play/a038/index.m3u8
 English Movies,Universal Comedy,skipped,failed at home,iptv-org,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
+English Movies,Universal Premiere,ok,,iptv-org,http://45.130.161.15:8000/play/a03f/index.m3u8
 English Movies,Viasat Kino,skipped,failed at home,iptv-org,http://176.61.157.250/TV1000/index.m3u8
 English Movies,Warner TV Asia,ok,,iptv-org,https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 English Movies,Watch it Scream!,ok,,iptv-org,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
@@ -1825,13 +1833,13 @@ Sports,CBS Sports HQ,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-5e9f2c05172a0f
 Sports,Cricket Gold,ok,,iptv-org,https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
 Sports,Cricket Gold,ok,,iptv-org,https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8
 Sports,Cricket Gold,ok,,iptv-org,https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
-Sports,DAZN Combat,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
-Sports,DD Sports,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
+Sports,DAZN Combat,ok,,iptv-org,https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+Sports,DD Sports,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 Sports,DD Sports,ok,,iptv-org,https://fta.ektv.in/live/64/64_0.m3u8
 Sports,DD Sports,skipped,failed at home,iptv-org,https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8
 Sports,DD Sports,ok,,iptv-org,https://cdn.pishow.tv/ott/live/1161/master.m3u8
 Sports,DD Sports,ok,,iptv-org,https://fta.ektv.in/live/280/master.m3u8
-Sports,DD Sports,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
+Sports,DD Sports,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
 Sports,DD Sports,ok,,iptv-org,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 Sports,DD Sports,ok,,iptv-org,https://cdn.pishow.tv/ott/live/13/master.m3u8
 Sports,DraftKings Network,ok,,iptv-org,https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
@@ -1853,11 +1861,11 @@ Sports,Eurosport 2,skipped,failed at home,iptv-org,https://r.eu.cdn-redge.media/
 Sports,Eurovision Sport,ok,,iptv-org,https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 Sports,F1 Channel,skipped,failed at home,iptv-org,https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
 Sports,FIFA+,ok,,iptv-org,https://jmp2.uk/plu-66997e8d3a4ad20008e50be9.m3u8
-Sports,FIFA+,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
-Sports,FIFA+,ok,,iptv-org,https://jmp2.uk/plu-660bfc032433010008def35a.m3u8
+Sports,FIFA+,ok,,iptv-org,https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
+Sports,FIFA+,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-660bfc032433010008def35a.m3u8
 Sports,FIFA+,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-660bfc7b2433010008def3e3.m3u8
 Sports,FIFA+,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-660c29f80cd4630008f1547c.m3u8
-Sports,FIFA+,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-660c2a2d2433010008df7e92.m3u8
+Sports,FIFA+,ok,,iptv-org,https://jmp2.uk/plu-660c2a2d2433010008df7e92.m3u8
 Sports,FIFA+,ok,,iptv-org,https://jmp2.uk/plu-660bfc4424e1d000085b5f93.m3u8
 Sports,FIFA+,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-66997d18a1b69e00082ee85f.m3u8
 Sports,FIFA+,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-660bfca524e1d000085b6007.m3u8
@@ -1908,7 +1916,7 @@ Sports,MLB,skipped,failed at home,iptv-org,https://pb-2y9ox4r1fy550.akamaized.ne
 Sports,MMA TV,skipped,failed at home,iptv-org,http://31.148.48.15/M1_Global/index.m3u8
 Sports,MUTV,ok,,iptv-org,https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 Sports,Marquee Sports Network,skipped,failed at home,iptv-org,https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
-Sports,Monster Jam,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
+Sports,Monster Jam,ok,,iptv-org,https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
 Sports,Monster Jam,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-65c33fd4dc10a40008f26af8.m3u8
 Sports,Monster Jam,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-65c340383a116800078c8454.m3u8
 Sports,Monster Jam,ok,,iptv-org,https://4b9627c7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X01vbnN0ZXJKYW1fSExT/playlist.m3u8
@@ -1940,7 +1948,7 @@ Sports,PFL MMA,ok,,iptv-org,https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e
 Sports,PFL MMA,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6334a574605f140007e233c4.m3u8
 Sports,PGA Tour,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-66c870112630fc0008137ae2.m3u8
 Sports,PGA Tour,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-66c86fff9ba9e800080d8ebe.m3u8
-Sports,PGA Tour,ok,,iptv-org,https://jmp2.uk/plu-66c86fed85e28d0008f8a9ec.m3u8
+Sports,PGA Tour,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-66c86fed85e28d0008f8a9ec.m3u8
 Sports,PGA Tour,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-66d885aef0f17500084b6750.m3u8
 Sports,PGA Tour,ok,,iptv-org,https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
 Sports,PGA Tour,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-5de94dacb394a300099fa22a.m3u8
@@ -1955,7 +1963,7 @@ Sports,Pluto TV Competition,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-603fde9
 Sports,Pluto TV Snooker 900,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8
 Sports,PokerGo,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8
 Sports,Premier Sports,skipped,failed at home,iptv-org,https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
-Sports,Premier Sports 1,ok,,iptv-org,http://94.130.33.171:8089/160/index.m3u8
+Sports,Premier Sports 1,unsure,timed out,iptv-org,http://94.130.33.171:8089/160/index.m3u8
 Sports,Premier Sports 2,skipped,failed at home,iptv-org,https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
 Sports,RACER International,ok,,iptv-org,https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
 Sports,REV'N Action,skipped,failed at home,iptv-org,https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
@@ -1989,7 +1997,7 @@ Sports,SEC Network,ok,,iptv-org,http://23.237.104.106:8080/USA_SEC_NETWORK/index
 Sports,Sky Racing 1,ok,,iptv-org,https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 Sports,Sky Racing 1,skipped,failed at home,iptv-org,https://skylivetab-new.akamaized.net/hls/live/2038780/sky1/index.m3u8
 Sports,Sky Racing 2,skipped,failed at home,iptv-org,https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8
-Sports,Sky Sports Main Event,ok,,iptv-org,http://94.130.33.171:8089/115/index.m3u8
+Sports,Sky Sports Main Event,unsure,timed out,iptv-org,http://94.130.33.171:8089/115/index.m3u8
 Sports,Slopes TV,ok,,iptv-org,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241
 Sports,Sports First TV,ok,,iptv-org,https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 Sports,SportsGrid,ok,,iptv-org,https://sportsgrid-tribal.amagi.tv/playlist.m3u8
@@ -2031,10 +2039,10 @@ Sports,Talent TV,skipped,failed at home,iptv-org,http://live.talenttv.lk:8080/hl
 Sports,Talent TV,ok,,iptv-org,https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
 Sports,Ten Sports Pakistan,skipped,failed at home,iptv-org,http://121.91.61.106:8000/play/a04h/index.m3u8
 Sports,Ten Sports Pakistan,ok,,iptv-org,https://live.msnetworks.net/ten-sports/master.m3u8
-Sports,Tennis Channel,ok,,iptv-org,https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8
+Sports,Tennis Channel,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8
 Sports,Tennis Channel,ok,,iptv-org,https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
 Sports,Tennis Channel,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6870c97b759366af055fe371.m3u8
-Sports,Tennis Channel,ok,,iptv-org,https://jmp2.uk/plu-6870c9ca759366af055fe891.m3u8
+Sports,Tennis Channel,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6870c9ca759366af055fe891.m3u8
 Sports,Tennis Channel,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6627621d56fc840008e47c90.m3u8
 Sports,Tennis Channel,skipped,failed at home,iptv-org,https://tennischannelintl-rakuten.amagi.tv/playlist.m3u8
 Sports,Tennis Channel,skipped,failed at home,iptv-org,https://tennischannel-int-samsunguk.amagi.tv/playlist.m3u8
@@ -2043,7 +2051,7 @@ Sports,Tennis Channel,ok,,iptv-org,http://138.59.177.78:9999/play/a0gl/index.m3u
 Sports,Tennis Channel,ok,,iptv-org,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
 Sports,Tennis Channel,skipped,failed at home,iptv-org,https://rezofoot.tv/Tennis/index.m3u8
 Sports,Tennis Channel,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
-Sports,Tennis Channel 2,unsure,timed out,iptv-org,https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
+Sports,Tennis Channel 2,ok,,iptv-org,https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 Sports,Tennis Channel 2,ok,,iptv-org,https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8
 Sports,The Cowboy Channel Canada,ok,,iptv-org,https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 Sports,Trace Sport Stars,ok,,iptv-org,https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8
@@ -2066,7 +2074,7 @@ Sports,World Poker Tour,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-6080381ab7c
 Sports,World Poker Tour,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-608016e446d73500075ea7e0.m3u8
 Sports,World Poker Tour,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-61781254560f2e00071b78ce.m3u8
 Sports,World Poker Tour,ok,,iptv-org,https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
-Sports,World Poker Tour,ok,,iptv-org,https://jmp2.uk/plu-617805a67267650007573ffd.m3u8
+Sports,World Poker Tour,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-617805a67267650007573ffd.m3u8
 Sports,World Poker Tour,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-5ad8d796e738977e2c31094a.m3u8
 Sports,World Poker Tour,ok,,iptv-org,https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8
 Sports,World Poker Tour,ok,,iptv-org,https://amg00218-wptenterprisesi-worldpokertour-klowdtv-5619e.amagi.tv/playlist/amg00218-wptenterprisesi-worldpokertour-klowdtv/playlist.m3u8
@@ -2080,7 +2088,7 @@ Sports,beIN SPORTS XTRA,ok,,iptv-org,https://bein-xtra-bein.amagi.tv/playlist.m3
 Sports,beIN SPORTS XTRA,ok,,iptv-org,https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
 Sports,beIN SPORTS XTRA,ok,,iptv-org,https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8
 Sports,beIN SPORTS XTRA,ok,,iptv-org,https://bein-xtra-xumo.amagi.tv/playlist.m3u8
-Sports,beIN Sports English 2,ok,,iptv-org,https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
+Sports,beIN Sports English 2,unsure,TimeoutError The read operation timed out,iptv-org,https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
 Sports,talkSPORT,ok,,iptv-org,https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
 Music,30A Music,ok,,iptv-org,https://30a-tv.com/music.m3u8
 Music,30A Music,ok,,iptv-org,https://30a-tv.com/feeds/ceftech/30atvmusic.m3u8
@@ -2210,7 +2218,7 @@ Music,Stryk TV,skipped,failed at home,free-tv,https://FFFFFFF110156200.tvustream
 Music,TVS Music Network,ok,,iptv-org,https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
 Music,TZiK,skipped,failed at home,iptv-org,https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
 Music,That's 70s,ok,,iptv-org,https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
-Music,That's 80s,ok,,iptv-org,https://jmp2.uk/plu-69ef54f3c700cf0140272def.m3u8
+Music,That's 80s,unsure,HTTP 429,iptv-org,https://jmp2.uk/plu-69ef54f3c700cf0140272def.m3u8
 Music,The Country Network,skipped,failed at home,iptv-org,https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
 Music,The Country Network,ok,,iptv-org,https://a-cdn.klowdtv.com/live2/countrytv_720p/playlist.m3u8
 Music,Trace Christmas,ok,,iptv-org,https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8
@@ -2296,5 +2304,5 @@ Islamic,Makkah TV,ok,,iptv-org,https://media2.streambrothers.com:1936/8122/8122/
 Islamic,Medina Live,ok,,bdix-iptv,http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8
 Islamic,Qatar TV The Holy Quran,ok,,iptv-org,https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
 Islamic,Qatar TV The Holy Quran,ok,,free-tv,https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
-Islamic,The Islamic Network,ok,,iptv-org,https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8
+Islamic,The Islamic Network,dead,HTTP 404,iptv-org,https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8
 Islamic,The Islamic Network,skipped,failed at home,iptv-org,http://daruttarbiyah.srfms.com:1935/daruttarbiyah/livestream/playlist.m3u8
